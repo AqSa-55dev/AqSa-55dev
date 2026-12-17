@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 64" width="860" height="64" role="img" aria-label="Footer">
   <defs>
     <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="50%" stop-color="#064E3B"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+      <stop offset="0%" stop-color="#001427"/>
+      <stop offset="55%" stop-color="#708D81" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#8D0801"/>
     </linearGradient>
   </defs>
+  <rect width="860" height="64" rx="12" fill="#001427"/>
   <rect width="860" height="64" rx="12" fill="url(#fbg)"/>
-  <path d="M0,26 C220,48 440,8 660,34 C760,46 820,28 860,22 L860,64 L0,64 Z" fill="#10B981" fill-opacity="0.16"/>
-  <text x="430" y="38" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#A7F3D0" letter-spacing="0.5">Turning ideas into shipped products · Karachi, Pakistan</text>
+  <path d="M0,26 C220,48 440,8 660,34 C760,46 820,28 860,22 L860,64 L0,64 Z" fill="#BF0603" fill-opacity="0.22"/>
+  <rect x="0.5" y="0.5" width="859" height="63" rx="11.5" fill="none" stroke="#F4D58D" stroke-opacity="0.22"/>
+  <text x="430" y="38" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4D58D" letter-spacing="0.5">Turning ideas into shipped products · Karachi, Pakistan</text>
 </svg>

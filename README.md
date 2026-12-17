@@ -5,17 +5,17 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://aqsa-55dev.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=Building+Flutter+apps%2C+React+%26+Next.js+interfaces;Turning+ideas+into+shipped%2C+responsive+products;Offline-First+PWAs+%C2%B7+Dashboards+%C2%B7+AI+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=BF0603&center=true&vCenter=true&width=650&lines=Building+Flutter+apps%2C+React+%26+Next.js+interfaces;Turning+ideas+into+shipped%2C+responsive+products;Offline-First+PWAs+%C2%B7+Dashboards+%C2%B7+AI+Experiences" alt="Typing SVG" />
 </a>
 
 <p>
   <a href="https://aqsa-55dev.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-BF0603?style=for-the-badge&logo=googlechrome&logoColor=F4D58D" alt="Portfolio" />
   </a>
   <a href="mailto:aqsakhilji2@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-0F172A?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-001427?style=for-the-badge&logo=gmail&logoColor=F4D58D" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Karachi%2C%20Pakistan-Open%20to%20Roles-064E3B?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Karachi%2C%20Pakistan-Open%20to%20Roles-708D81?style=for-the-badge" alt="Location" />
 </p>
 
 </div>
@@ -84,24 +84,24 @@
 <div align="center">
 
 **Frontend & Web**  
-![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Vite](https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF)
+![React](https://img.shields.io/badge/React-001427?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-001427?style=for-the-badge&logo=nextdotjs&logoColor=F4D58D)
+![TypeScript](https://img.shields.io/badge/TypeScript-001427?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-001427?style=for-the-badge&logo=javascript&logoColor=F4D58D)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-001427?style=for-the-badge&logo=tailwindcss&logoColor=708D81)
+![Vite](https://img.shields.io/badge/Vite-001427?style=for-the-badge&logo=vite&logoColor=F4D58D)
 
 **Mobile & Cross-Platform**  
-![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=02569B)
-![Dart](https://img.shields.io/badge/Dart-0F172A?style=for-the-badge&logo=dart&logoColor=0175C2)
-![React Native](https://img.shields.io/badge/React_Native-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-0F172A?style=for-the-badge&logo=expo&logoColor=FFFFFF)
+![Flutter](https://img.shields.io/badge/Flutter-001427?style=for-the-badge&logo=flutter&logoColor=708D81)
+![Dart](https://img.shields.io/badge/Dart-001427?style=for-the-badge&logo=dart&logoColor=708D81)
+![React Native](https://img.shields.io/badge/React_Native-001427?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-001427?style=for-the-badge&logo=expo&logoColor=F4D58D)
 
 **Backend, Cloud & Tools**  
-![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![Google Gemini](https://img.shields.io/badge/Gemini_AI-0F172A?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
-![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032)
+![Firebase](https://img.shields.io/badge/Firebase-001427?style=for-the-badge&logo=firebase&logoColor=F4D58D)
+![Google Gemini](https://img.shields.io/badge/Gemini_AI-001427?style=for-the-badge&logo=googlegemini&logoColor=F4D58D)
+![Vercel](https://img.shields.io/badge/Vercel-001427?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/Git-001427?style=for-the-badge&logo=git&logoColor=BF0603)
 
 </div>
 
@@ -110,8 +110,8 @@
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AqSa-55dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=10B981&icon_color=10B981&text_color=64748B" height="165" alt="AqSa-55dev GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AqSa-55dev&layout=compact&hide_border=true&bg_color=00000000&title_color=10B981&text_color=64748B" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AqSa-55dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=BF0603&icon_color=708D81&text_color=64748B" height="165" alt="AqSa-55dev GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AqSa-55dev&layout=compact&hide_border=true&bg_color=00000000&title_color=BF0603&text_color=64748B" height="165" alt="Top Languages" />
 </div>
 
 <div align="center">
