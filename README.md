@@ -5,17 +5,17 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://aqsa-55dev.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=BF0603&center=true&vCenter=true&width=650&lines=Building+Flutter+apps%2C+React+%26+Next.js+interfaces;Turning+ideas+into+shipped%2C+responsive+products;Offline-First+PWAs+%C2%B7+Dashboards+%C2%B7+AI+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=4FA395&center=true&vCenter=true&width=650&lines=Building+Flutter+apps%2C+React+%26+Next.js+interfaces;Turning+ideas+into+shipped%2C+responsive+products;Offline-First+PWAs+%C2%B7+Dashboards+%C2%B7+AI+Experiences" alt="Typing SVG" />
 </a>
 
 <p>
   <a href="https://aqsa-55dev.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-BF0603?style=for-the-badge&logo=googlechrome&logoColor=F4D58D" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-708D81?style=for-the-badge&logo=googlechrome&logoColor=F4D58D" alt="Portfolio" />
   </a>
   <a href="mailto:aqsakhilji2@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-001427?style=for-the-badge&logo=gmail&logoColor=F4D58D" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Karachi%2C%20Pakistan-Open%20to%20Roles-708D81?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Karachi%2C%20Pakistan-Open%20to%20Roles-2A4D59?style=for-the-badge" alt="Location" />
 </p>
 
 </div>
@@ -101,7 +101,7 @@
 ![Firebase](https://img.shields.io/badge/Firebase-001427?style=for-the-badge&logo=firebase&logoColor=F4D58D)
 ![Google Gemini](https://img.shields.io/badge/Gemini_AI-001427?style=for-the-badge&logo=googlegemini&logoColor=F4D58D)
 ![Vercel](https://img.shields.io/badge/Vercel-001427?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-001427?style=for-the-badge&logo=git&logoColor=BF0603)
+![Git](https://img.shields.io/badge/Git-001427?style=for-the-badge&logo=git&logoColor=F4D58D)
 
 </div>
 
@@ -110,8 +110,8 @@
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AqSa-55dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=BF0603&icon_color=708D81&text_color=64748B" height="165" alt="AqSa-55dev GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AqSa-55dev&layout=compact&hide_border=true&bg_color=00000000&title_color=BF0603&text_color=64748B" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AqSa-55dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=4FA395&icon_color=708D81&text_color=64748B" height="165" alt="AqSa-55dev GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AqSa-55dev&layout=compact&hide_border=true&bg_color=00000000&title_color=4FA395&text_color=64748B" height="165" alt="Top Languages" />
 </div>
 
 <div align="center">
