@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:064E3B,100:10B981&height=210&section=header&text=Aqsa%20Basheer&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20%26%20Flutter%20Developer%20%C2%B7%20AI-Integrated%20Interfaces&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Aqsa Basheer Banner" />
+<img src="./assets/banner.svg" width="100%" alt="Aqsa Basheer Banner" />
 
 <!-- Animated Typing Tagline -->
 <a href="https://aqsa-55dev.github.io/portfolio/">
@@ -115,5 +115,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:064E3B,100:0F172A&height=90&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer" />
 </div>

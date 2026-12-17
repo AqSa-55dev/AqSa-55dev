@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 200" width="860" height="200" role="img" aria-label="Aqsa Basheer - Frontend and Flutter Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="860" height="200" rx="16" fill="url(#bg)"/>
+  <rect width="860" height="200" rx="16" fill="url(#grid)"/>
+  <rect width="860" height="200" rx="16" fill="url(#glow)"/>
+
+  <!-- Decorative Wave -->
+  <path d="M0,158 C180,128 320,185 520,152 C680,126 780,148 860,132 L860,200 L0,200 Z" fill="#10B981" fill-opacity="0.12"/>
+  <path d="M0,174 C210,148 390,192 610,164 C740,148 810,164 860,156 L860,200 L0,200 Z" fill="#10B981" fill-opacity="0.18"/>
+
+  <!-- Subtle Border -->
+  <rect x="0.5" y="0.5" width="859" height="199" rx="15.5" fill="none" stroke="#10B981" stroke-opacity="0.25"/>
+
+  <!-- Text Content -->
+  <text x="430" y="88" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#F8FAFC" letter-spacing="-0.5">Aqsa Basheer</text>
+  <text x="430" y="122" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#34D399" letter-spacing="0.4">Frontend &amp; Flutter Developer · AI-Integrated Interfaces</text>
+</svg>
